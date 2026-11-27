@@ -15,7 +15,7 @@ manifest:
       import: app/west.yml
     - name: zmk-layout-shift
       remote: kot149
-      revision: v1
+      revision: v2
     - name: zmk-rgbled-widget
       remote: caksoylar
       revision: main
