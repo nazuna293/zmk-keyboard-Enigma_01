@@ -18,7 +18,7 @@ manifest:
       revision: v1
     - name: zmk-rgbled-widget
       remote: caksoylar
-      revision: v0.3
+      revision: main
     - name: zmk-listeners
       remote: ssbb
       revision: v1
